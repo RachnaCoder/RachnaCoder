@@ -3,7 +3,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=rachnacoder&label=Profile%20views&color=0e75b6&style=flat" alt="rachnacoder" /> </p>
 
-- 🔭 I’m currently working on [PaperStack](https://github.com/RachnaCoder/PaperStack.git)
 
 - 🌱 I’m currently learning **AI Foundations from Oracle University**
 
